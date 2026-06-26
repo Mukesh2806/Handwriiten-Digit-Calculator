@@ -1,0 +1,6 @@
+node_modules/
+__pycache__/
+*.env
+*.onnx
+*.engine
+.DS_Store
